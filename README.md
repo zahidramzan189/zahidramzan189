@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Zahid 👋
 
-<!--
-**zahidramzan189/zahidramzan189** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Computer Science Student** passionate about **Machine Learning and Software Engineering**.
 
-Here are some ideas to get you started:
+🛠 **Skills:** Python, C++, TensorFlow, scikit-learn, pandas, SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 **Projects:**
+- [Credit Card Fraud Detection](https://github.com/yourusername/project1)
+- [Movie Recommendation Engine](https://github.com/yourusername/project2)
+- [Image Classifier with TensorFlow](https://github.com/yourusername/project3)
+
+📫 **Reach me at:** your.email@example.com | [LinkedIn](https://linkedin.com/in/yourusername)
+
+💡 I’m open to **2025 internship opportunities** in **Machine Learning / Data Science / Software Engineering**.
