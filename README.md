@@ -64,8 +64,7 @@ Five roles (customer, pharmacy, admin, delivery, analyst), 87 routes, map search
 
 `FastAPI` `Next.js 15` `PostgreSQL` `Redis` `Celery` `scikit-learn` `PWA`
 
-<a href="MEDINET_LIVE_LINK"><img src="https://img.shields.io/badge/Live%20demo-00D2FF?style=flat-square&logo=render&logoColor=white"/></a>
-<a href="https://github.com/zahidramzan189/MEDINET_REPO"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github"/></a>
+<a href="https://github.com/zahidramzan189/medinet"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github"/></a>
 
 </td>
 <td width="50%" valign="top">
@@ -91,8 +90,7 @@ A credit-scoring ML model served behind an API with a dashboard for risk analyst
 
 `Python` `scikit-learn` `Machine Learning` `Render`
 
-<a href="CREDIT_RISK_LIVE_LINK"><img src="https://img.shields.io/badge/Live%20demo-00D2FF?style=flat-square&logo=render&logoColor=white"/></a>
-<a href="https://github.com/zahidramzan189/CREDIT_RISK_REPO"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github"/></a>
+<a href="https://github.com/zahidramzan189/enterprise-credit-risk-engine"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github"/></a>
 
 </td>
 <td width="50%" valign="top">
@@ -148,16 +146,8 @@ A credit-scoring ML model served behind an API with a dashboard for risk analyst
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=zahidramzan189&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=zahidramzan189&show_icons=true&theme=tokyonight&hide_border=true" alt="stats"/>
   <img height="170" src="https://streak-stats.demolab.com?user=zahidramzan189&theme=tokyonight&hide_border=true" alt="streak"/>
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=zahidramzan189&theme=tokyo-night&hide_border=true&area=true" alt="activity graph"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=zahidramzan189&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" alt="trophies"/>
 </p>
 
 <p align="center">
